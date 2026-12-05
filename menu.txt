@@ -98,34 +98,34 @@ Date,Categorie,Nom,Description,Prix_FCFA,Disponible,Ordre
 10/11/2026,Boissons,Jus Foléré ,,500,Oui,22
 10/11/2026,Boissons,Jus Baobab,,1 000,Oui,23
 10/11/2026,Boissons,Boissons gazeuses au choix,"Planète Cocktails\ grenadine\ lemon\fruits sauvages, fanta , Coca-Cola",500,Oui,24
-4/12/2026,Plats,1/4 de Poulet sauce basquaise + Accompagnement au choix,1/4 de Poulet sauce basquaise + Accompagnement au choix,2 500,Oui,1
-4/12/2026,Plats,Porc Grillé + Accompagnement au choix,Porc Grillé + Accompagnement au choix,2 500,Oui,2
-4/12/2026,Plats,Carpe Grillé + Accompagnement au choix,Carpe Grillé + Accompagnement au choix,3 000,Oui,3
-4/12/2026,Plats,Bar Grillé + Acoompagnements,Bar Grillé + Acoompagnements,3 500,Oui,4
-4/12/2026,Plats,Poisson grillé + Accompagnement au choix,Poisson grillé + Accompagnement au choix,3 500,Non,5
-4/12/2026,Plats,Emincé bœuf + Accompagnement au choix ,Emincé bœuf + Accompagnement au choix ,2 500,Oui,6
-4/12/2026,Accompagnements,Riz vapeus ,,500,Oui,7
-4/12/2026,Accompagnements,Plantains Frits,,500,Oui,8
-4/12/2026,Accompagnements,Plantains Vapeur,,500,Oui,9
-4/12/2026,Accompagnements,Bâtons de manioc,,500,Oui,10
-4/12/2026,Accompagnements,Pommes de terre Frits ,,500,Oui,11
-4/12/2026,Boissons,Jus detox ,,1 000,Oui,12
-4/12/2026,Boissons,Jus Gingembre,,500,Oui,13
-4/12/2026,Boissons,Jus Cocktail ,,500,Oui,14
-4/12/2026,Boissons,Jus Papaye Citron,,500,Oui,15
-4/12/2026,Boissons,Jus Goyage ,,1 000,Oui,16
-4/12/2026,Boissons,Jus Corossol,,1 000,Oui,17
-4/12/2026,Boissons,Jus d'ananas ,,500,Oui,18
-4/12/2026,Boissons,Jus Citron ,,500,Oui,19
-4/12/2026,Boissons,Jus Cassimango,,500,Oui,20
-4/12/2026,Boissons,Jus Beterave,,1 000,Oui,21
-4/12/2026,Boissons,Jus Foléré ,,500,Oui,22
-4/12/2026,Boissons,Jus Baobab,,1 000,Oui,23
-4/12/2026,Boissons,Boissons gazeuses au choix,,500,Oui,24
-4/12/2026,Petit-déjeuner,Croques Monsieur ,,1 000,Non,25
-4/12/2026,Petit-déjeuner,Gaufres au chocolat,,1 000,Non,26
-4/12/2026,Petit-déjeuner,Gaufres au sucre glacé,,1 000,Non,27
-4/12/2026,Petit-déjeuner,Omelette garnie,Sardine plus pattes au choix ,1 000,Oui,28
-4/12/2026,Salades,Salade de crudité classique ,,1 500,Oui,29
-4/12/2026,Salades,Salade du chef sans fromage ,,2 000,Oui,30
-4/12/2026,Salades,Salade du chef avec fromage ,,2 500,Oui,31
+5/12/2026,Plats,1/4 de Poulet sauce basquaise + Accompagnement au choix,1/4 de Poulet sauce basquaise + Accompagnement au choix,2 500,Oui,1
+5/12/2026,Plats,Porc Grillé + Accompagnement au choix,Porc Grillé + Accompagnement au choix,2 500,Oui,2
+5/12/2026,Plats,Carpe Grillé + Accompagnement au choix,Carpe Grillé + Accompagnement au choix,3 000,Oui,3
+5/12/2026,Plats,Bar Grillé + Acoompagnements,Bar Grillé + Acoompagnements,3 500,Oui,4
+5/12/2026,Plats,Poisson grillé + Accompagnement au choix,Poisson grillé + Accompagnement au choix,3 500,Non,5
+5/12/2026,Plats,Emincé bœuf + Accompagnement au choix ,Emincé bœuf + Accompagnement au choix ,2 500,Oui,6
+5/12/2026,Accompagnements,Riz vapeus ,,500,Oui,7
+5/12/2026,Accompagnements,Plantains Frits,,500,Oui,8
+5/12/2026,Accompagnements,Plantains Vapeur,,500,Oui,9
+5/12/2026,Accompagnements,Bâtons de manioc,,500,Oui,10
+5/12/2026,Accompagnements,Pommes de terre Frits ,,500,Oui,11
+5/12/2026,Boissons,Jus detox ,,1 000,Oui,12
+5/12/2026,Boissons,Jus Gingembre,,500,Oui,13
+5/12/2026,Boissons,Jus Cocktail ,,500,Oui,14
+5/12/2026,Boissons,Jus Papaye Citron,,500,Oui,15
+5/12/2026,Boissons,Jus Goyage ,,1 000,Oui,16
+5/12/2026,Boissons,Jus Corossol,,1 000,Oui,17
+5/12/2026,Boissons,Jus d'ananas ,,500,Oui,18
+5/12/2026,Boissons,Jus Citron ,,500,Oui,19
+5/12/2026,Boissons,Jus Cassimango,,500,Oui,20
+5/12/2026,Boissons,Jus Beterave,,1 000,Oui,21
+5/12/2026,Boissons,Jus Foléré ,,500,Oui,22
+5/12/2026,Boissons,Jus Baobab,,1 000,Oui,23
+5/12/2026,Boissons,Boissons gazeuses au choix,,500,Oui,24
+5/12/2026,Petit-déjeuner,Croques Monsieur ,,1 000,Non,25
+5/12/2026,Petit-déjeuner,Gaufres au chocolat,,1 000,Non,26
+5/12/2026,Petit-déjeuner,Gaufres au sucre glacé,,1 000,Non,27
+5/12/2026,Petit-déjeuner,Omelette garnie,Sardine plus pattes au choix ,1 000,Oui,28
+5/12/2026,Salades,Salade de crudité classique ,,1 500,Oui,29
+5/12/2026,Salades,Salade du chef sans fromage ,,2 000,Oui,30
+5/12/2026,Salades,Salade du chef avec fromage ,,2 500,Oui,31
